@@ -1,0 +1,42 @@
+<html>
+<head>
+    <title>mi coleccion</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <%- include('partials/header') %>
+    <h2 class="section-title">Soporte</h2>
+<main>
+<div class="soporte-container">
+  <p>Si tienes dudas o problemas con mispeliculas.com, envíanos tu consulta:</p>
+
+  <form class="soporte-form">
+    <label>
+      Nombre
+      <input type="text" name="nombre" placeholder="Tu nombre" required>
+    </label>
+
+    <label>
+      Correo electrónico
+      <input type="email" name="correo" placeholder="tucorreo@ejemplo.com" required>
+    </label>
+
+    <label>
+      Mensaje
+      <textarea name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje" required></textarea>
+    </label>
+
+    <button type="button">Enviar </button>
+  </form>
+</div>
+   </main>
+    <!--Footer-->
+
+ <%- include("partials/footer") %>
+
+  </body>
+
+
+
+</html>

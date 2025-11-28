@@ -1,0 +1,40 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;   /* logo izq, nav dcha */
+  background: var(--header-bg, #fff);
+  padding: 12px 28px;
+  border-bottom: 2px solid var(--light-grey, #e2e2e2);
+  box-sizing: border-box;
+}
+
+.logo img {
+  height: 48px;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-left: auto;               /* Esto empuja el menu a la derecha*/
+}
+
+.nav-menu a {
+  font-weight: bold;
+  color: #232021;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 3px;
+  transition: background .18s, color .15s;
+}
+
+.nav-menu a.active {
+  background: var(--active-bg, #292627);
+  color: #fff;
+}
+
+.nav-menu a.register {
+  background: var(--register-bg, #817575);
+  color: var(--register-color, #fff);
+  font-weight: bold;
+}

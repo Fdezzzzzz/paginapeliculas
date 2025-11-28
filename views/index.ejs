@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mis Películas</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+
+    <!-- Header -->
+    <%- include('partials/header') %>
+
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Bienvenido a mispeliculas.com</h1>
+        <p class="subtitle">En mispeliculas.com podrás crear tu colección de películas favoritas y ver todos sus detalles</p>
+      </div>
+      
+      <img src="/images/fotocine.jpg" alt="hero background" class="hero-bg"/>
+    </section>
+    <main>
+      <h2 class="section-title">Descubre más películas que puedes añadir a tus colecciones :</h2>
+      <div class="movies-gallery">
+        <div class="movie-card">
+          <div class="imagen-pelicula">
+            <img src="/images/beats.jpg">
+            </div>
+          <div class="titulo-pelicula">Beats</div>
+        </div>
+        <div class="movie-card">
+          <div class="imagen-pelicula">
+            <img src="/images/celda211.jpg">
+          </div>
+          <div class="titulo-pelicula">Celda 211</div>
+        </div>
+        <div class="movie-card">
+          <div class="imagen-pelicula">
+            <img src="/images/el-show-de-truman.jpg">
+          </div>
+          <div class="titulo-pelicula">El Show De Truman</div>
+        </div>
+        <div class="movie-card">
+          <div class="imagen-pelicula">
+            <img src="/images/padrenohaymasqueuno5.jpg">
+          </div>
+          <div class="titulo-pelicula">Padre No Hay Mas Que Uno 5</div>
+        </div>
+        <div class="movie-card">
+          <div class="imagen-pelicula">
+            <img src="/images/thepurgueforever.jpg">
+          </div>
+          <div class="titulo-pelicula">The Purgue Forever</div>
+        </div>
+        
+    </main>
+      <!--Footer-->
+
+    <%- include("partials/footer") %>
+  </body>
+</html>

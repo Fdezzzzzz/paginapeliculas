@@ -1,0 +1,29 @@
+
+<html>
+  <head>
+    <title>mi coleccion</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <%- include('partials/header') %>
+<main>
+    <h2 class="section-title">Mi colección:</h2>
+<div class="movies-gallery">
+  <% peliculas.forEach(peli => { %>
+    <a href="/item/<%= peli.id %>" class="movie-card">
+      <img src="<%= peli.imagen %>" alt="Cartel de <%= peli.titulo %>" class="movie-thumb" />
+      <div class="movie-title"><%= peli.titulo %></div>
+      <div class="movie-year"><%= peli.anio %></div>
+      <div class="movie-genre"><%= peli.genero %></div>
+    </a>
+  <% }) %>
+</div>
+</main>
+ <!--Footer-->
+
+ <%- include("partials/footer") %>
+
+  </body>
+
+</html>

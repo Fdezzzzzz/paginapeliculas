@@ -1,0 +1,59 @@
+[
+    {
+      "id": 1,
+      "titulo": "Inception",
+      "imagen": "/images/inception.jpg",
+      "anio": 2010,
+      "genero": "Ciencia ficción",
+      "descripcion": "Un ladrón especializado en el robo de secretos a través de los sueños debe realizar el trabajo más difícil de su vida."
+    },
+    {
+      "id": 2,
+      "titulo": "Interstellar",
+      "imagen": "/images/interstellar.jpg",
+      "anio": 2014,
+      "genero": "Aventura, Ciencia ficción",
+      "descripcion": "Un grupo de astronautas viaja a través de un agujero de gusano en busca de un nuevo hogar para la humanidad."
+    },
+    {
+      "id": 3,
+      "titulo": "El Padrino",
+      "imagen": "/images/godfather.jpg",
+      "anio": 1972,
+      "genero": "Drama, Crimen",
+      "descripcion": "La vida de la familia mafiosa Corleone y la transición de poder en la organización."
+    },
+    {
+      "id": 4,
+      "titulo": "Pulp Fiction",
+      "imagen": "/images/pulpfiction.jpg",
+      "anio": 1994,
+      "genero": "Crimen, Comedia negra",
+      "descripcion": "Dos asesinos a sueldo, una pareja de delincuentes y un boxeador se cruzan en una historia llena de humor negro y violencia."
+    },
+    {
+      "id": 5,
+      "titulo": "Amélie",
+      "imagen": "/images/amelie.jpg",
+      "anio": 2001,
+      "genero": "Comedia romántica",
+      "descripcion": "La peculiar vida de Amélie Poulain en París y su misión de hacer felices a los demás."
+    },
+    {
+      "id": 6,
+      "titulo": "Toy Story",
+      "imagen": "/images/toystory.jpg",
+      "anio": 1995,
+      "genero": "Animación, Aventura",
+      "descripcion": "Las aventuras de juguetes que cobran vida cuando los humanos no están cerca."
+    },
+    {
+      "id": 7,
+      "titulo": "Matrix",
+      "imagen": "/images/matrix.jpg",
+      "anio": 1999,
+      "genero": "Acción, Ciencia ficción",
+      "descripcion": "Un hacker descubre la verdadera realidad y lucha contra el sistema que controla a la humanidad."
+    }
+  ]
+  
